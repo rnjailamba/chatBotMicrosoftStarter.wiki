@@ -1,1 +1,2 @@
-https://gist.github.com/rnjailamba/2863a9508d602eacd4abc8a010ebc04f
+https://blogs.msdn.microsoft.com/sarahsays/2016/06/01/microsoft-bot-framework-part-2/       
+https://docs.botframework.com/en-us/node/builder/guides/debug-locally-with-vscode/#navtitle   
